@@ -26,3 +26,10 @@ Estou aprendendo como funciona o fluxo real de trabalho de um desenvolvedor:
 
 ## 📌 Comandos Git praticados
 
+git clone
+git add .
+git commit -m "mensagem"
+git push
+git pull
+git branch
+git checkout
